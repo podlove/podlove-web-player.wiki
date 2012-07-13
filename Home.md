@@ -2,6 +2,11 @@ Welcome to the Podlove Web Player wiki!
 
 ## Ideas by @pjeweb
 
+### Views
+* On blog in article
+* On blog in article list (multiple players)
+* On external site (embedded as iframe)
+
 ### Functions
 * media player (mediaelement.js)
 * Jump to Chapter
