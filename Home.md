@@ -1,1 +1,32 @@
-Welcome to the podlove-web-player wiki!
+Welcome to the Podlove Web Player wiki!
+
+## Ideas by @pjeweb
+
+### Functions
+* media player (mediaelement.js)
+* Jump to Chapter
+* Share deeplink or permalink
+  * Link,
+  * Twitter,
+  * Facebook,
+  * Google Plus
+* Embed `<iframe>`
+* flattr
+* show cover
+* Transscipt/Comment/Links
+
+### Global Settings
+* Allow embedding
+* Allow sharing permalink
+* Allow sharing deeplink
+* Flatter Settings
+* Default Cover
+* Default Size (audio/video)
+
+### Shortcode Settings
+* Backend Widget (that adds field to db entry)
+  * Chapterlist
+  * Transscipt/Comment/Links
+* Cover URL
+* Episode Title
+* Sources
