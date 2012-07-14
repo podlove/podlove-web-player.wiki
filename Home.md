@@ -19,6 +19,7 @@ Welcome to the Podlove Web Player wiki!
 * flattr
 * show cover
 * Transscipt/Comment/Links
+* styling (disableable)
 
 ### Global Settings
 * Allow embedding
