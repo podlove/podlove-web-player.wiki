@@ -13,3 +13,6 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Wir hören Stimmen](http://wir-hoeren-stimmen.de)
 * [Mikrowelle](http://mikrowelle.me)
 * [Serienabfertigung] (htttp://serienabfertigung.de)
+* [die Hörsuppe] (http://hoersuppe.de)
+* [fast forward] (http://ff.hoersuppe.de)
+* [firtz] (http://firtz.hoersuppe.de)
