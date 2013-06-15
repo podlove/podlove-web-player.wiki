@@ -12,3 +12,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Spoiler Alert Quickflick](http://quickflick.spoileralert.bildungsangst.de)
 * [Wir hören Stimmen](http://wir-hoeren-stimmen.de)
 * [Mikrowelle](http://mikrowelle.me)
+* [Serienabfertigung] (htttp://serienabfertigung.de)
