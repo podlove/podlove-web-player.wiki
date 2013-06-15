@@ -6,6 +6,8 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 
 
 ##German Podcasts
+* [Das Podcast-Ding](http://podunion.com/podunion-podcast/das-podcast-ding)
+* [Magazin](http://podunion.com/podunion-podcast/magazin)
 * [Rausgehauen](http://rausgehauen.bildungsangst.de)
 * [Spoiler Alert Quickflick](http://quickflick.spoileralert.bildungsangst.de)
 * [Wir hören Stimmen](http://wir-hoeren-stimmen.de)
