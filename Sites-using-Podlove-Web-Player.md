@@ -6,3 +6,4 @@ Are you using Podlove Web Player, but without the Podlove Publisher for your pod
 
 
 ##German Podcasts
+* [Robotiklabor] (http://www.robotiklabor.de)
