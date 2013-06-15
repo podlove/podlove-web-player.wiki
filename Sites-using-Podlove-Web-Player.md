@@ -1,4 +1,4 @@
-Are you using Podlove Web Player, but without the Podlove Publisher for your podcast on your website? We'd love to hear about you. Why not add your site to this ever-growing list of podcast who use Podlove tools. If you use the [Podlove Publisher](https://github.com/podlove/podlove-publisher) also, please add your Podcast to [the Podlove Publisher list](https://github.com/podlove/podlove-publisher/wiki/Sites-using-Podlove-Publisher).
+Are you using Podlove Web Player, but _without_ the Podlove Publisher for your podcast on your website? We'd love to hear about you. Why not add your site to this ever-growing list of podcast who use Podlove tools. If you use the [Podlove Publisher](https://github.com/podlove/podlove-publisher) also, please add your Podcast to [the Podlove Publisher list](https://github.com/podlove/podlove-publisher/wiki/Sites-using-Podlove-Publisher).
 
 
 ##English Podcasts
