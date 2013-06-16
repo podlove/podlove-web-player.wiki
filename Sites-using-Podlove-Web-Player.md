@@ -16,3 +16,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [die Hörsuppe] (http://hoersuppe.de)
 * [fast forward] (http://ff.hoersuppe.de)
 * [firtz] (http://firtz.hoersuppe.de)
+* [Breitband DRadio](http://breitband.dradio.de/)
