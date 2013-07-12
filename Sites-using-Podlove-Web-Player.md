@@ -18,3 +18,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [firtz] (http://firtz.hoersuppe.de)
 * [Breitband DRadio](http://breitband.dradio.de/)
 * [Tales of Interest](http://talesofinterest.de)
+* [#GeekTalk](http://geektalk.ch/)
