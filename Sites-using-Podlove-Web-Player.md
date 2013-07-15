@@ -19,3 +19,6 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Breitband DRadio](http://breitband.dradio.de/)
 * [Tales of Interest](http://talesofinterest.de)
 * [#GeekTalk](http://geektalk.ch/)
+* [Point](http://point.wikibyte.org/)
+* [Podbe Podcast Verzeichnis](http://podbe.wikibyte.org/)
+* [Relive Radio Liveplayer](https://github.com/McCouman/ReLiveRadio-JsonP-about-Ajax)
