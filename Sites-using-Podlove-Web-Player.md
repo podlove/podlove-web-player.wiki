@@ -24,3 +24,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Relive Radio Liveplayer](https://github.com/McCouman/ReLiveRadio-JsonP-about-Ajax)
 * [Binärgewitter Talk](http://blog.binaergewitter.de/)
 * [Der Stammtisch](http://derstammtisch.de/)
+* [AstroGeo](http://podcast.pikarl.de/)
