@@ -25,3 +25,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Binärgewitter Talk](http://blog.binaergewitter.de/)
 * [Der Stammtisch](http://derstammtisch.de/)
 * [AstroGeo](http://podcast.pikarl.de/)
+* [neXGam Podcast](http://www.nexgam.de/podcast.html)
