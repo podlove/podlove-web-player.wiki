@@ -26,3 +26,4 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 * [Der Stammtisch](http://derstammtisch.de/)
 * [AstroGeo](http://podcast.pikarl.de/)
 * [neXGam Podcast](http://www.nexgam.de/podcast.html)
+* [Claudia Hoppe Impro Podcast](http://claudiahoppe.com/category/podcast/)
