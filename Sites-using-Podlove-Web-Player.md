@@ -2,7 +2,7 @@ Are you using Podlove Web Player, but _without_ the Podlove Publisher for your p
 
 
 ##English Podcasts
-
+* [Geek News Radio (from Sixgun Productions)](http://sixgun.org/)
 
 
 ##German Podcasts
