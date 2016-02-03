@@ -14,4 +14,5 @@ Commit messages should follow the [angular commit message guidelines](https://gi
 ## Releases
 
 Currently the code is released from [release](https://github.com/podlove/podlove-web-player/tree/release)
+
 Version numbers will follow *breaking change*.*feature*.*fix*
