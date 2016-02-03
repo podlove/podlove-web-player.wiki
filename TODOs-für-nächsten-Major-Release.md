@@ -11,6 +11,12 @@ Regular Player
 
 ### Coding
 
+* Lokalisierung
 * Performance bei Start
 * Bug-Fixing
+  * Identifikation der zwingenden Bugs und markieren im Trello
+* optimierte Layouts umsetzen
 
+### Allgemein
+
+* Übersetzungen evtl. aktualisieren
