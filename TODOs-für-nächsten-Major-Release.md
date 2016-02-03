@@ -5,12 +5,12 @@ Regular Player
   * Responsive Verhalten (Breakpointsystem)
   * Tab-Darstellung allgemein (Icons doppel, leere Leisten, Typo vs Icons, ...)
 * Tab-Layout
-  * Sharing Layout
-  * Download
-* 
-
+  * Sharing Layout optimieren
+  * Download Layout optimieren
+  * Info Layout optimieren
 
 ### Coding
 
 * Performance bei Start
 * Bug-Fixing
+
