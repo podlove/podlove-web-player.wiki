@@ -11,6 +11,7 @@ Hier eine Übersicht zum Umgang mit Metadaten.
   * Link
   * Bild (image)
   * Sprache
+  * Social Media Profiles
 * Episoden
   * Titel (title)
   * Untertitel (subtitle)
