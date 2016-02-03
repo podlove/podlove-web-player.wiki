@@ -10,12 +10,14 @@ Hier eine Übersicht zum Umgang mit Metadaten.
   * Zusammenfassung (summary)
   * Link
   * Bild (image)
+  * Sprache
 * Episoden
   * Titel (title)
   * Untertitel (subtitle)
   * Zusammenfassung (summary)
   * Bild (image)
   * Link
+  * Sprache
 * Kapitel
   * Zeitmarken
   * Titel
