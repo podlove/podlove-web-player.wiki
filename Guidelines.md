@@ -1,6 +1,6 @@
 ## Coding
 
-Code formatting and quality is checked by [eslint](http://eslint.org). Run `gulp eslint` in the project repo.
+Code formatting and quality is checked by [eslint](http://eslint.org). Run `gulp lint` in the project repo.
 
 Informal agreements: 
 
