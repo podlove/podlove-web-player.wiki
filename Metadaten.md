@@ -32,6 +32,9 @@ Hier eine Übersicht zum Umgang mit Metadaten.
 
 * Transkripte
 * Sprecher (contributors)
+** Name
+** Profiles
+** Bild
 
 
 ### irgendwann geplante
