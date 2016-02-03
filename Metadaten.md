@@ -1,5 +1,7 @@
 Hier eine Übersicht zum Umgang mit Metadaten.
 
+=> Zwingende müssen noch ergänzt werden
+
 ### Aktuell unterstützt
 
 * Publisher
