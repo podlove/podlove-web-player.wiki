@@ -3,7 +3,7 @@ Hier eine Übersicht zum Umgang mit Metadaten.
 ### Aktuell unterstützt
 
 * Publisher
-  * Publsher-URL
+  * Publisher-URL
 * Podcast/Show
   * Titel (title)
   * Untertitel (subtitle)
