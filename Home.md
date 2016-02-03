@@ -1,1 +1,1 @@
-Non-public Wiki. For internal use only.
+Hier ist das Wiki für Podlove.
