@@ -2,6 +2,8 @@ Hier eine Übersicht zum Umgang mit Metadaten.
 
 ### Aktuell unterstützt
 
+* Publisher
+  * Publsher-URL
 * Podcast/Show
   * Titel (title)
   * Untertitel (subtitle)
@@ -21,12 +23,12 @@ Hier eine Übersicht zum Umgang mit Metadaten.
 * Daten
   * Aufnahmedatum
   * Veröffentlichungsdatum
-* Podcast Info (Wie ist da die Unterstruktur?)
 
 
 ### Konkret geplante
 
 * Transkripte
+* Sprecher (contributors)
 
 
 ### irgendwann geplante
