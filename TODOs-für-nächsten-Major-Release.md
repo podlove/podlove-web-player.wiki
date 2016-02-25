@@ -14,7 +14,7 @@ Regular Player
 * Lokalisierung
 * Performance bei Start
 * Bug-Fixing
-  * Identifikation der zwingenden Bugs und markieren im Trello
+  * <s>Identifikation der zwingenden Bugs und markieren im Trello</s>
 * optimierte Layouts umsetzen
 
 ### Allgemein
