@@ -10,21 +10,18 @@ If you're interested in discussing podcasting topics in general, please visit [s
 
 ## Podlove Docs
 
-### Podlove Project
-* [podlove.github.com](http://podlove.github.com)
-
-### Web Player
-* [docs.podlove.org/podlove-web-player](http://docs.podlove.org/podlove-web-player/)
+* **Podlove Project:** [podlove.github.com](http://podlove.github.com)
+* **Web Player:** [docs.podlove.org/podlove-web-player](http://docs.podlove.org/podlove-web-player/)
 
 ## Report an issue
-If you encounter a specific problem using the Podlove Web Player that you think is a bug, or you see a problem in the documentation, you can report the issue here:
-https://github.com/podlove/podlove-web-player/issues
+If you encounter a specific problem using the Podlove Web Player that you think is a bug, or you see a problem in the documentation, you can report the issue here:<br>
+[github.com/podlove/podlove-web-player/issues](https://github.com/podlove/podlove-web-player/issues)
 
 Also, if you have ideas for new features for player, please submit them as a [Github issue](https://github.com/podlove/podlove-web-player/issues).
 
-Have a look on the Trello board to watch the status and progress of your issues:
+Have a look on the Trello board to watch the status and progress of your issues:<br>
 [trello.com/b/mFPdgi1P/podlove-web-player](https://trello.com/b/mFPdgi1P/podlove-web-player)
 
 ## Update the documentation
-For contributing to Podlove Web Player documentation, see:
-https://github.com/podlove/podlove.github.com
+For contributing to Podlove Web Player documentation, see:<br>
+[github.com/podlove/podlove.github.com](https://github.com/podlove/podlove.github.com)
