@@ -27,4 +27,4 @@ Have a look on the Trello board to watch the status and progress of your issues:
 
 ## Update the documentation
 For contributing to Podlove Web Player documentation, see:
-* https://github.com/podlove/podlove.github.com
+https://github.com/podlove/podlove.github.com
