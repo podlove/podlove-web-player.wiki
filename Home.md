@@ -1,4 +1,4 @@
-# Send feedback about Podlove Webplayer
+# Send feedback about the Podlove Web Player
 
 ## Join the conversation
 
