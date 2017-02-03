@@ -1,4 +1,4 @@
 ## v4
-* [Features]
-* [Previews](PReviews)
+* [Features](Features)
+* [Previews](Previews)
 * [Architektur](Architektur)
