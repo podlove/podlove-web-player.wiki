@@ -1,13 +1,3 @@
-# Preview
-[Embedded](http://podlove-player.surge.sh)  
-[Standalone](http://podlove-player.surge.sh/standalone.html)
-
-# Changelog
-
-- Play States
-- Adaptiver embedded iFrame
-- Update Renderer auf Vue.js
-
 # Architecture
 
 ```
