@@ -24,6 +24,6 @@
 ## Transkripte ★
 
 #### Legende
-✓ -> Implementiert
-➤ -> In Bearbeitung
-★ -> In Planung 
+✓ -> Implementiert  
+➤ -> In Bearbeitung  
+★ -> In Planung  
