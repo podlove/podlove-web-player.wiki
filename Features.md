@@ -22,6 +22,9 @@
 - Höhe ist fixiert
 
 ## Settings ➤
+- Einstellung der Lautstärke
+- Einstellung der Abspielgeschwindigkeit
+- Export Debug Dump 
 
 ## Live Streams ★
 
