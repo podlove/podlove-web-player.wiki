@@ -6,8 +6,8 @@
 ## Embedding (JS) ✓
 - Player kann mittels JavaScript in DOM injected werden
 - Player wird in Sandbox (iframe) gerendert
-- Player breite kann vom Theme/DOM definiert werden
-- Player höhe passt sich dem Inhalt des Players an
+- Breite kann vom Theme/DOM definiert werden
+- Höhe passt sich dem Inhalt des Players an
 
 ## Kapitel ✓
 
