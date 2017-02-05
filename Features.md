@@ -14,8 +14,8 @@
 ## Sharing (non JS) ➤
 - Player wird mittels iframe eingebettet
 - Player wird in Sandbox (iframe) gerendert
-- Player breite kann vom Theme/DOM definiert werden
-- Player Höhe ist fixiert
+- Breite kann vom Theme/DOM definiert werden
+- Höhe ist fixiert
 
 ## Settings ➤
 
