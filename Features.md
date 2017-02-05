@@ -10,6 +10,10 @@
 - Höhe passt sich dem Inhalt des Players an
 
 ## Kapitel ✓
+- Anzeige von Kapiteln
+- Anzeige Spielzeit/Dauer sowie verbleibende Zeit
+- Visualisierung des aktiven Kapitels
+- Auswahl von Kapitel über Liste
 
 ## Sharing (non JS) ➤
 - Player wird mittels iframe eingebettet
